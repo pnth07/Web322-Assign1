@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wildlife Sighting Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="badge">WEB322 • Assignment 1</p>
+          <h1>Wildlife Sighting Tracker</h1>
+          <p class="subtitle">
+            A simple Express.js app that loads wildlife sighting data and exposes API endpoints for filtering and searching.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#endpoints">View API Endpoints</a>
+            <a class="btn ghost" href="/api/sightings">Try /api/sightings</a>
+          </div>
+
+          <div class="meta">
+            <div class="meta-item">
+              <span class="meta-label">Student</span>
+              <span class="meta-value">Nhat Thinh Phan</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Student ID</span>
+              <span class="meta-value">121480248</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img class="avatar" src="/images/your-photo.jpg" alt="Photo of Nhat Thinh Phan" />
+          <div class="hero-card-body">
+            <h2 class="card-title">About Me</h2>
+            <p>
+              I’m a Computer Programming student at Seneca. I enjoy building clean web apps and learning how backend APIs work.
+              My goal is to become more confident with Express routing, async file loading, and array methods like
+              <code>filter</code>, <code>map</code>, <code>find</code>, and <code>findIndex</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="grid">
+      <article class="card">
+        <h2 class="card-title">Project Overview</h2>
+        <p>
+          This application reads sighting records from a local JSON file and provides multiple endpoints to:
+          return all sightings, filter verified records, list unique species, search for specific species, and return recent entries.
+        </p>
+
+        <div class="pill-row">
+          <span class="pill">Express.js</span>
+          <span class="pill">Async/Await</span>
+          <span class="pill">JSON File Data</span>
+          <span class="pill">Array Methods</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">What I Practiced</h2>
+        <ul class="list">
+          <li>Serving static assets from the <strong>public</strong> folder</li>
+          <li>Loading JSON data with <strong>fs.promises</strong> and error handling</li>
+          <li>Building API routes that return structured JSON responses</li>
+          <li>Using <strong>filter/map/find/findIndex</strong> to process arrays</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="endpoints" class="card endpoints">
+      <div class="section-head">
+        <h2 class="card-title">Available API Endpoints</h2>
+        <p class="muted">Click any endpoint to test it in your browser.</p>
+      </div>
+
+      <div class="endpoint-grid">
+        <a class="endpoint" href="/api/sightings">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings</span>
+          </div>
+          <p class="desc">Retrieve all wildlife sightings</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/verified">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/verified</span>
+          </div>
+          <p class="desc">Get only verified sightings</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/species-list">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/species-list</span>
+          </div>
+          <p class="desc">List all unique species names</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/habitat/forest">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/habitat/forest</span>
+          </div>
+          <p class="desc">Find all sightings in forest habitats</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/search/eagle">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/search/eagle</span>
+          </div>
+          <p class="desc">Search for eagle sightings</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/find-index/moose">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/find-index/moose</span>
+          </div>
+          <p class="desc">Get index position of moose sighting</p>
+        </a>
+
+        <a class="endpoint" href="/api/sightings/recent">
+          <div class="endpoint-top">
+            <span class="method">GET</span>
+            <span class="path">/api/sightings/recent</span>
+          </div>
+          <p class="desc">Get 3 most recent sightings</p>
+        </a>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 • Nhat Thinh Phan</p>
+      <p class="muted">Wildlife Sighting Tracker</p>
+    </div>
+  </footer>
+</body>
+</html>

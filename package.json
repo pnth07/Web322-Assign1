@@ -1,0 +1,16 @@
+{
+  "name": "wildlife-sighting-tracker",
+  "version": "1.0.0",
+  "description": "WEB322 Assignment 1 - Wildlife Sighting Tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Nhat Thinh Phan",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}
